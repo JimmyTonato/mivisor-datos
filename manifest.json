@@ -1,0 +1,22 @@
+{
+ "formato": "mivisor.biblioteca/2",
+ "revision": 1613,
+ "publicado": "2027-01-02T18:24:00Z",
+ "cambios_desde": 1607,
+ "cifrado": {
+  "alg": "AES-256-GCM",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iteraciones": 200000,
+  "comprimido": "gzip",
+  "cabecera": "MVB1 + sal(16) + nonce(12)"
+ },
+ "ficheros": {
+  "biblioteca": "biblioteca.enc",
+  "cambios": "cambios.enc"
+ },
+ "totales": {
+  "canales": 295,
+  "ids": 1838,
+  "categorias": 51
+ }
+}
